@@ -1,0 +1,182 @@
+@import "tailwindcss";
+@layer base {
+    body{
+        font-family: "Poppins", sans-serif;
+    }
+}
+
+
+@tailwind utilities;
+
+:root {
+  --primary: #6d28d9;
+  --secondary: #c4b5fd;
+  --dark: #0f172a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body.dark {
+  background-color: #020617;
+  color: white;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+body.light {
+  background-color: #f3f4f6;
+  color: #111827;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.menu li a {
+  position: relative;
+  transition: all 0.3s;
+}
+
+.menu li a::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: var(--primary);
+  transition: all 0.3s;
+}
+
+.light .menu li a::after {
+  background-color: var(--primary);
+}
+
+.menu li a:hover::after {
+  width: 100%;
+}
+
+.menu li a:hover {
+  color: var(--secondary);
+}
+
+.light .menu li a:hover {
+  color: var(--primary);
+}
+
+.project-box {
+  margin-top: 50px;
+}
+
+.contact {
+  margin-bottom: 100px;
+}
+
+input,
+textarea {
+  background-color: transparent;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: white;
+  opacity: 0.5;
+}
+
+.light input::placeholder,
+.light textarea::placeholder {
+  color: #111827;
+  opacity: 0.5;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+}
+
+.light input:focus,
+.light textarea:focus {
+  outline: none;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 99;
+  transition: all 0.3s;
+}
+.back-to-top:hover {
+  transform: translateY(-5px);
+}
+
+.preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #020617;
+  z-index: 9999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.5s;
+}
+
+.light .preloader {
+  background-color: #f3f4f6;
+}
+
+.preloader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.preloader .loader {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #fff;
+  border-top-color: transparent;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.light .preloader .loader {
+  border: 5px solid #111827;
+  border-top-color: transparent;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    text-align: center;
+  }
+  .hero img {
+    margin: auto;
+  }
+  .tools {
+    margin: 100px 20px 0 20px;
+  }
+  .project {
+    margin: 100px 20px 0 20px;
+  }
+}
+@media (max-width: 640px) {
+  .hero {
+    margin: 0 10px;
+  }
+  .Tentang {
+    margin-top: 100px;
+  }
+  .Tentang .w-full {
+    padding: 20px;
+  }
+}
