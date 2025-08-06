@@ -88,7 +88,7 @@ import project1 from "/assets/Project/project1.png";
 import project2 from "/assets/Project/project2.png";
 import project3 from "/assets/Project/project3.png";
 import project4 from "/assets/Project/project4.png";
-import project5 from "/assets/Project/project5.webp";
+import project5 from "/assets/Project/project5.png";
 
 
 export const listProject = [
@@ -132,8 +132,9 @@ export const listProject = [
     id: 5,
     gambar: project5,
     nama: "Web Portfolio",
-    desk: "Lorem ipsum dolor sit, amet consectetur adipisicing elit. Quis, laborum!",
-    tools: ["HTML", "CSS", "Javascript", "Bootsrap"],
+    desk: "Portofolio latihan React+Tailwind",
+    tools: ["JavaScript", "Tailwind", "CSS", "HTML"],
+    link: "https://portofolio-aldi-projects.vercel.app/",
     dad: "600",
   },
 ];
